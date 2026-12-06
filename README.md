@@ -39,51 +39,7 @@ Variáveis, tipos e operadores · Estrutura sequencial · Estrutura de controle 
 * **Inteligência Artificial:** Google Gemini
 * **Hospedagem:** Render
 
-## Como Executar Localmente
 
-### Pré-requisitos
-
-* Python 3.10 ou superior
-* Git
-* Uma chave de API do Google Gemini, criada no [Google AI Studio](https://aistudio.google.com/)
-
-### Passo a passo (Linux)
-
-1. Clone o repositório:
-
-```bash
-git clone https://github.com/fenixrebnn/EvoluiCode.git
-cd EvoluiCode
-```
-
-2. Crie e ative o ambiente virtual:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-3. Instale as dependências:
-
-```bash
-pip install -r backend/requirements.txt
-```
-
-4. Crie o arquivo `backend/.env` com a sua chave:
-
-```env
-GEMINI_API_KEY=sua_chave_aqui
-```
-
-5. Inicie o servidor:
-
-```bash
-uvicorn app.main:app --app-dir backend --reload
-```
-
-6. Abra `http://127.0.0.1:8000` no navegador.
-
-> Nunca envie o arquivo `backend/.env` para o GitHub.
 
 ## Estrutura do Projeto
 
