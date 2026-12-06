@@ -2,7 +2,7 @@
 
 Plataforma web para iniciantes praticarem Python, com testes automáticos e o apoio da **Kaia**, uma tutora com Inteligência Artificial.
 
-🔗 **Acesse:** [COLE AQUI O LINK DO RENDER]
+🔗 **Acesse:** https://evoluicode.onrender.com/
 
 ## Sobre o Projeto
 
@@ -12,7 +12,7 @@ A Kaia não entrega a solução pronta. Ela dá dicas graduais e faz perguntas q
 
 ## Como Funciona?
 
-1. **Escolha um exercício:** filtre por tema e dificuldade.
+1. **Escolha um exercício:** pode filtrar por tema e dificuldade.
 2. **Escreva e execute:** o código Python roda no próprio navegador e passa por testes automáticos.
 3. **Receba orientação:** quando um teste falha, a Kaia comenta o que pode estar errado e sugere o próximo passo.
 4. **Explique seu código:** a plataforma pontua automaticamente a explicação e a Kaia faz um comentário personalizado.
@@ -107,8 +107,3 @@ EvoluiCode/
 * É necessária conexão com a internet para executar o código e conversar com a Kaia.
 * A hospedagem gratuita pode levar cerca de um minuto para responder no primeiro acesso.
 
-## Equipe
-
-Trabalho acadêmico da Universidade de Brasília (UnB).
-
-* [NOMES DA EQUIPE]
